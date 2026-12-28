@@ -1,0 +1,6 @@
+{
+  "name": "جريدة المدى - ليث رباح الدين مخلف",
+  "description": "مقال منشور على طراز جريدة المدى حول الخبير التقني الشاب ليث رباح الدين مخلف، وجه تقني شاب في زمن الابتكار وصناعة المستقبل الرقمي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
